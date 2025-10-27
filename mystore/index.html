@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ar" dir="rtl" id="html-tag">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-lang-ar="متجر الملابس الكلاسيكية — Modern Classic" data-lang-en="Modern Classic Apparel Store">متجر الملابس الكلاسيكية — Modern Classic</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body id="body" dir="rtl">
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">MC</div>
+        <div>
+          <h1 id="brand-title" data-lang-ar="Modern Classic" data-lang-en="Modern Classic">Modern Classic</h1>
+          <div class="muted" id="brand-tagline" style="font-size:12px" data-lang-ar="ملابس رجالية ونسائية كلاسيكية بتصاميم عصرية" data-lang-en="Classic and Modern Apparel for Men and Women">ملابس رجالية ونسائية كلاسيكية بتصاميم عصرية</div>
+        </div>
+      </div>
+      <nav id="main-nav">
+        <a href="#men-clothing" data-lang-text="ملابس الرجال" data-lang-key="men-clothing">ملابس الرجال</a>
+        <a href="#women-clothing" data-lang-text="ملابس النساء" data-lang-key="women-clothing">ملابس النساء</a>
+        <a href="#shoes" data-lang-text="الأحذية" data-lang-key="shoes">الأحذية</a>
+        <a href="#accessories" data-lang-text="الإكسسوارات" data-lang-key="accessories">الإكسسوارات</a>
+        <a href="#contact" data-lang-text="تواصل معنا" data-lang-key="Contact">تواصل معنا</a>
+      </nav>
+      <input type="text" id="search-input" class="search-bar" placeholder="بحث عن منتجات..." data-lang-ar-ph="بحث عن منتجات..." data-lang-en-ph="Search for products...">
+      <div class="actions">
+        <button class="btn" id="theme-toggle" title="تبديل الثيم" data-lang-ar-title="تبديل الثيم" data-lang-en-title="Toggle Theme"><i class="fas fa-moon"></i></button>
+        <button class="btn" id="lang-toggle" data-lang="ar"><i class="fas fa-globe"></i> <span id="lang-text">English</span></button>
+        <button class="btn" id="wishlist-btn" title="المفضلة" data-lang-ar-title="المفضلة" data-lang-en-title="Wishlist"><i class="fas fa-heart"></i> <span id="wishlist-count">0</span></button>
+        <button class="btn primary" id="cart-btn" title="سلة المشتريات" data-lang-ar-title="سلة المشتريات" data-lang-en-title="Shopping Cart"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></button>
+      </div>
+    </header>
+
+    <section class="hero" id="hero-section">
+      <div class="hero-left">
+          <div class="eyebrow" data-lang-text="جودة فاخرة · قطع محدودة" data-lang-key="hero-eyebrow">جودة فاخرة · قطع محدودة</div>
+          <h2 data-lang-text="تألّق كلاسيكي — لمسة عصرية" data-lang-key="hero-h2">تألّق كلاسيكي — لمسة عصرية</h2>
+          <p data-lang-text="مجموعة مختارة من القطع الكلاسيكية المصممة بعناية — بدلات، قمصان، معاطف وإكسسوارات. مواد عالية الجودة وتصميم يليق بك." data-lang-key="hero-p">مجموعة مختارة من القطع الكلاسيكية المصممة بعناية — بدلات، قمصان، معاطف وإكسسوارات. مواد عالية الجودة وتصميم يليق بك.</p>
+          <div class="hero-cta">
+            <button class="btn primary" data-lang-text="اكتشف المجموعة" data-lang-key="discover-btn">اكتشف المجموعة</button>
+            <button class="btn" data-lang-text="اطلع على العروض" data-lang-key="offers-btn">اطلع على العروض</button>
+          </div>
+                </div>
+      
+      <div class="hero-right">
+        <div class="carousel-container">
+          <div class="slide active">
+            <img class="hero-img" src="https://miro.medium.com/v2/resize:fit:1400/0*zfpMRqOL7Yj5vAkU.jpg" alt="Hero Slide 1">
+          </div>
+          <div class="slide">
+            <img class="hero-img" src="https://cdn.prod.website-files.com/64d10d3a2f789c50e4acc4eb/6799f54cfda6305a09e86e91_65097de28be2ef92064ba74e_Italian_%25C2%25A7.jpeg" alt="Hero Slide 2">
+          </div>
+          <div class="slide">
+            <img class="hero-img" src="https://luxurylondon.co.uk/wp-content/uploads/2022/08/best-classic-watches-xl-hd.jpg" alt="Hero Slide 3">
+          </div>
+ <div class="slide">
+            <img class="hero-img" src="https://www.fashionbeans.com/wp-content/uploads/2023/07/velascamilano_fixingthepantshelm.jpg" alt="Hero Slide 3">
+          </div>
+          <div class="indicators">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <section id="men-clothing" class="section">
+      <h3 data-lang-text="ملابس الرجال" data-lang-key="men-clothing">ملابس الرجال</h3>
+      <div id="men-clothing-grid" class="grid">
+        </div>
+    </section>
+
+    <section id="women-clothing" class="section">
+      <h3 data-lang-text="ملابس النساء" data-lang-key="women-clothing">ملابس النساء</h3>
+      <div id="women-clothing-grid" class="grid">
+        </div>
+    </section>
+    
+    <section id="shoes" class="section">
+      <h3 data-lang-text="الأحذية" data-lang-key="shoes">الأحذية</h3>
+      <h4 data-lang-text="أحذية رجالية" data-lang-key="men-shoes" style="margin: 20px 0 10px; font-weight: 600;">أحذية رجالية</h4>
+      <div id="men-shoes-grid" class="grid">
+        </div>
+      <h4 data-lang-text="أحذية نسائية" data-lang-key="women-shoes" style="margin: 30px 0 10px; font-weight: 600;">أحذية نسائية</h4>
+      <div id="women-shoes-grid" class="grid">
+        </div>
+    </section>
+    
+    <section id="accessories" class="section">
+      <h3 data-lang-text="الإكسسوارات" data-lang-key="accessories">الإكسسوارات</h3>
+      <div id="accessories-grid" class="grid">
+        </div>
+    </section>
+
+
+    <section id="about" class="section" style="display:flex;gap:18px;flex-wrap:wrap;align-items:stretch">
+      <div style="flex:1;min-width:280px;padding:20px;background:var(--card);border-radius:14px;box-shadow:0 10px 30px var(--shadow-light);transition:background 0.3s">
+        <h3 data-lang-text="حول المتجر" data-lang-key="about-title">حول المتجر</h3>
+        <p class="muted" data-lang-text="نؤمن بالحِرفية والتصميم الخالد. كل قطعة تخضع لاختبارات جودة صارمة ونستخدم أفضل الخامات لضمان مظهر وراحة لا مثيل لها." data-lang-key="about-p">نؤمن بالحِرفية والتصميم الخالد. كل قطعة تخضع لاختبارات جودة صارمة ونستخدم أفضل الخامات لضمان مظهر وراحة لا مثيل لها.</p>
+        <ul class="muted">
+          <li data-lang-text="شحن دولي وآمن" data-lang-key="feat-shipping">شحن دولي وآمن</li>
+          <li data-lang-text="سياسة إرجاع لمدة 14 يومًا" data-lang-key="feat-return">سياسة إرجاع لمدة 14 يومًا</li>
+          <li data-lang-text="خدمة عملاء احترافية" data-lang-key="feat-support">خدمة عملاء احترافية</li>
+        </ul>
+      </div>
+      
+      <form id="contact-form" class="contact-form" style="width:320px;min-width:260px;padding:20px;background:linear-gradient(180deg,var(--glass),rgba(255,255,255,0.8));border-radius:14px;backdrop-filter:blur(6px);box-shadow:0 6px 18px rgba(11,90,74,0.06);transition:background 0.3s">
+        <h3 id="contact" data-lang-text="تواصل معنا" data-lang-key="contact-title">تواصل معنا</h3>
+        <p class="muted" data-lang-text="للطلبات أو الأسئلة راسلنا عبر النموذج:" data-lang-key="contact-p">للطلبات أو الأسئلة راسلنا عبر النموذج:</p>
+        
+        <input type="text" id="contact-name" name="name" placeholder="الاسم الكامل" required data-lang-ar-ph="الاسم الكامل" data-lang-en-ph="Full Name">
+        <input type="email" id="contact-email" name="email" placeholder="البريد الإلكتروني" required data-lang-ar-ph="البريد الإلكتروني" data-lang-en-ph="Email Address">
+        <textarea id="contact-message-body" name="message" rows="4" placeholder="رسالتك" required data-lang-ar-ph="رسالتك" data-lang-en-ph="Your Message"></textarea>
+
+        <button type="submit" class="btn primary" style="width:100%;margin-top:12px" data-lang-text="إرسال الرسالة" data-lang-key="send-message-btn">إرسال الرسالة</button>
+        <div id="contact-message" style="display:none;"></div>
+      </form>
+    </section>
+
+    <footer>
+      <div class="footer-grid">
+        <div>
+          <strong id="footer-brand-name">Modern Classic</strong>
+          <div class="muted" data-lang-text="حقوق الطبع والنشر © 2025" data-lang-key="footer-copyright">حقوق الطبع والنشر © 2025</div>
+        </div>
+        <div class="muted">
+            <span data-lang-text="شروط الخدمة" data-lang-key="ts">شروط الخدمة</span> · 
+            <span data-lang-text="سياسة الخصوصية" data-lang-key="pp">سياسة الخصوصية</span> · 
+            <span data-lang-text="طرق الشحن" data-lang-key="sm">طرق الشحن</span>
+        </div>
+      </div>
+    </footer>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 data-lang-text="سلة المشتريات" data-lang-key="cart-modal-title">سلة المشتريات</h3>
+            <ul id="cart-list" class="modal-list">
+                </ul>
+            <div id="cart-total" class="modal-total"></div>
+            <button class="btn primary" style="width:100%;margin-top:20px;" data-lang-text="إتمام الشراء" data-lang-key="checkout-btn">إتمام الشراء</button>
+        </div>
+    </div>
+
+    <div id="wishlist-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 data-lang-text="قائمة المفضلة" data-lang-key="wishlist-modal-title">قائمة المفضلة</h3>
+            <ul id="wishlist-list" class="modal-list">
+                </ul>
+        </div>
+    </div>
+
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
